@@ -1,6 +1,9 @@
 {
   "name": "app-ux-benchmark",
-  "owner": { "name": "mayurskakade" },
+  "description": "UX benchmarking and redesign skill for Claude Code.",
+  "owner": {
+    "name": "mayurskakade"
+  },
   "plugins": [
     {
       "name": "app-ux-benchmark",
