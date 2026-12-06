@@ -1,0 +1,11 @@
+{
+  "name": "app-ux-benchmark",
+  "owner": { "name": "mayurskakade" },
+  "plugins": [
+    {
+      "name": "app-ux-benchmark",
+      "source": "./",
+      "description": "Benchmark an app's UX against shipped competitors and turn it into concept screens and a phased build plan."
+    }
+  ]
+}

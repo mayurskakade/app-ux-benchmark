@@ -1,0 +1,10 @@
+{
+  "name": "app-ux-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark an app's UX against shipped competitors: feature inventory from code, App Store + Dribbble screenshots, contact sheets, weighted scoring, Stitch concept screens and a phased build plan.",
+  "author": { "name": "mayurskakade" },
+  "homepage": "https://github.com/mayurskakade/app-ux-benchmark",
+  "repository": "https://github.com/mayurskakade/app-ux-benchmark",
+  "license": "MIT",
+  "keywords": ["ux", "design", "benchmark", "competitor-research", "redesign", "stitch", "skill"]
+}
